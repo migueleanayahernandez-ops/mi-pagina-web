@@ -1,0 +1,575 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+
+
+body {
+    font-family: "Bebas Neue", cursive;
+}
+
+p {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.header {
+    background: linear-gradient(
+        180deg,
+        rgba(251,205,49,1) 0%,
+        rgba(249,196,40,1) 51%,
+        rgba(246, 179, 32) 100%);
+        min-height: 70vh;
+        display: flex;
+        align-items: center;
+    }
+
+    .menu {
+        position: absolute; /*FIJO EN LA PARTE SUPERIOR */
+        top: 0;
+        left: 0;
+        right: 0;
+        z-index: 1000;
+        display: flex;
+        background: transparent;
+        padding: 15px 30px;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    .menu-icono {
+        width: 45px; /* PARA AJUSTAR EL TAMAÑO */
+        height: auto; /* PARA MANTENER LA PROPORCION */
+        transition: transform 0.3s ease, filter 0.3s ease;
+        cursor: pointer;
+    }
+
+    .menu-icono:hover {
+        transform: scale(1.3); /* SE AGRANDA */
+        filter: invert(49%) sepia(72%) saturate(3883%) hue-rotate(338deg) brightness(110%) contrast(110%); /* CAMBIA DE COLOR, PUEDES AJUSTAR LOS VALORES */ 
+    }
+
+    .logo img {
+        width: 130px; /* AJUSTA SEGUN EL TAMAÑO QUE QUIERAS POR DEFECTO */
+        transition: transform 0.3s ease; /* SUAVIZA LA ANIMACION */
+        cursor: pointer; 
+    }
+
+    .logo img:hover {
+        transform: scale(1.2); /* SE AGRANDA  UN 20% AL PASAR EL MOUSE */
+    }
+
+    .menu .navbar ul li {
+        position: relative;
+        float: left;
+    }
+
+    .menu .navbar ul li a {
+        font-size: 30px;
+        padding: 20px;
+        color: #3f3f3f;
+        display: block;
+        font-weight: bold;
+        transition: all 0.3s ease;
+    }
+
+    .menu .navbar ul li a:hover {
+        color: #e06927;
+        transform: scale(1.1); /* EFECTO CRECER */
+        text-shadow: 0 2px 6px rgba(0,0,0,0.2);
+    }
+
+    .socials-1 a img {
+        width: 35px; /* AJUSTA EL TAMAÑO BASE DEL ICONO */
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+        border-radius: 50%; /* PARA QUE EL GLOW SIGA LA FORMA */
+        margin-right: 15px;
+    }
+
+    .socials-1 a img {
+        transform: scale(1.2); /* SE AGRANDA UN POCO */
+    }
+
+    #menu {
+        display: none;
+    }
+
+    .menu label {
+        cursor: pointer;
+        display: none;
+    }
+
+    .header-content {
+        padding: 100px 0;
+        display: flex;
+        align-items: center;
+    }
+
+    .header-txt {
+        width: 50%;
+        padding-right: 100px;
+    }
+
+    .header-txt h1 {
+        font-size: 140px;
+        line-height: 150px;
+        color: #ffffff;
+        margin-bottom: 25px;
+    }
+
+    p {
+        font-size: 18px;
+        color: #424242;
+        margin-bottom: 35px;
+    }
+
+    .btn-1,
+    .btn-2 {
+        display: inline-block;
+        padding: 13px 30px;
+        background-color: #f55442; /* COLOR DE FONDO */
+        color: #ffffff; /* TEXTO EN BLNACO */
+        border: none;
+        border-radius: 20px;
+        font-size: 18px;
+        cursor: pointer;
+        text-decoration: none; /* QUITAR SUBRAYADO EN LOS ENLACES */
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .btn-1:hover,
+    .btn-2:hover {
+        transform: scale(1.1); /* AGRANDAR UN POCO */
+        box-shadow: 0 8px 20px rgba(245, 84, 66, 0.5); /* SOMBRA GLOW */
+        background-color: #e56820;
+    }
+
+    .header-img {
+        width: 50px;
+        text-align: center;
+    }
+
+    .header-img img {
+        width: 550px;
+    }
+
+    .about {
+        padding: 100px;
+        background-color: #efefef;
+    }
+
+
+    .about-content {
+        display: flex;
+        position: relative;
+    }
+
+    /* IMAGEN DE HOJAS */
+    .ab1 {
+        position: absolute;
+        width: 50px;
+        left: 0;
+        top: 0;
+        rotate: 220deg;
+    }
+
+    /* IMAGEN DE HOJAS */
+    .ab2 {
+        position: absolute;
+        width: 50px;
+        left: 1230px;
+        top: 450px;
+        rotate: 380deg;
+    }
+
+    .ab3 {
+        position: absolute;
+        width: 150px;
+        right: 0;
+    }
+
+    .about-img {
+        width: 1000px;
+        text-align: center;
+    }
+
+    .about-img img {
+        width: 350px;
+    }
+
+    .about-txt {
+        width: 50%;
+    }
+
+    h2 {
+        font-size: 80px;
+        line-height: 90px;
+        color: #3f3f3f;
+        margin-bottom: 25px;
+    }
+
+    
+   /* === SECCIÓN INFORMACIÓN === */
+.information {
+    background: #fbfbfb; /* color de fondo suave, puedes cambiarlo */
+    padding: 80px 20px;  /* espacio arriba y abajo */
+    text-align: center;
+}
+
+.in1 {
+    position: absolute;
+    width: 50px;
+    left: 0;
+    right: 0;
+    rotate: 220deg;
+}
+
+.in2 {
+    position: absolute;
+    width: 50px;
+    left: 30;
+    right: 0;
+    rotate: 40deg;
+}
+
+.information-content {
+    text-align: center;
+    margin-bottom: 50px;
+    position: relative;
+}
+
+.information-content h2 {
+    font-size: 80px;
+    color: #3f3f3f;
+    margin-bottom: 15px;
+}
+
+.information-content p {
+    font-size: 20px;
+    color: #555;
+}
+
+/* SCROLL, SALTO DE UNA PAGINA A OTRA SEA SUAVE */
+html {
+    scroll-behavior: smooth;
+}
+
+/* === CONTENEDOR GENERAL DE TABLA Y FORM === */
+.contact {
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-start;
+    flex-wrap: wrap; /* para que en pantallas pequeñas se acomode uno debajo del otro */
+    gap: 40px;
+}
+
+/* === TABLA === */
+.contact-table {
+    flex: 1;
+    min-width: 300px;
+    max-width: 600px;
+    padding: 25px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
+
+.contact-table span {
+    font-size: 40px;
+    font-weight: bold;
+    color: #f55442;
+}
+
+.contact-table h3 {
+    font-size: 60px;
+    margin-bottom: 25px;
+    color: #3f3f3f;
+}
+
+.ingredientes {
+    border-collapse: collapse; /*JUNTA BORDES */ 
+    width: 100%;
+    margin: 20px 0;
+    font-size: 18px;
+    text-align: center;
+    cursor: pointer;
+}
+
+.ingredientes th {
+        background-color: #f55442; /* COLOR ENCABEZADO */
+        color: #fff;
+        padding: 15px;
+        font-size: 20px;
+        text-transform: uppercase;
+    }
+
+    .ingredientes td {
+        padding: 12px 15px;
+        border-bottom: 1px solid #ddd;
+    }
+
+    .ingredientes tr:nth-child(even) {
+        background-color: #f9f9f9; /* ALTERNAR FILAS */
+    }
+
+    .ingredientes tr:hover {
+        background-color: #ffe6d5;
+        transition: 0.3s ease-in-out;
+    }
+
+/* === FORMULARIO === */
+.contact-form {
+    flex: 1;
+    min-width: 300px;
+    max-width: 500px;
+    padding: 25px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.15);
+}
+
+.contact-form h3 {
+    font-size: 40px;
+    margin-bottom: 25px;
+    color: #3f3f3f;
+    text-align: center;
+}
+
+.contact-form form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 15px;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    font-size: 18px;
+    outline: none;
+    transition: 0.3s ease;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: #f55442;
+    box-shadow: 0 0 8px rgba(245,84,66,0.3);
+}
+
+/* === BOTÓN BONITO === */
+.contact-form button {
+    background: linear-gradient(45deg, #f55442, #e56820);
+    color: #fff;
+    font-size: 22px;
+    padding: 10px;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: 0.4s;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+
+.contact-form button:hover {
+    transform: translateY(-3px) scale(1.05);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+.footer {
+    border-top: 2px solid #e8e8e8;
+    padding: 50px 0 0 0;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+}
+
+.link-img {
+    text-align: center;
+}
+
+.link-img img {
+    width: 100px;
+    margin-bottom: 10px;
+}
+
+.socials-2 img {
+    width: 35px;
+    margin: 10px;
+}
+
+.link h3 {
+    font-size: 22px;
+    color: #3f3f3f;
+    margin-bottom: 15px;
+}
+
+.link a {
+    font-size: 18px;
+    display: block;
+    color: #3f3f3f;
+    margin-bottom: 20px;
+}
+
+.link a:hover {
+    color: #e06927;
+}
+
+.footer-copy {
+    padding: 25px;
+    text-align: center;
+    border-top: 1px solid #e8e8e8;
+}
+
+.footer-copy p {
+    color: #7c7c7c;
+    font-size: 16px;
+    margin: 0;
+}
+
+@media(max-width:991px) {
+
+    .menu {
+        padding: 30px;
+    }
+
+    .menu label {
+        display: initial;
+    }
+
+    .socials-1 {
+        display: none;
+    }
+
+    .menu .navbar {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background-color: #3f3f3f;
+        display: none;
+    }
+
+    .menu .navbar ul li {
+        width: 100%;
+    }
+
+    .menu .navbar ul li a {
+        color: #ffffff;
+    }
+
+    #menu:checked ~ .navbar {
+        display: initial;
+    } 
+
+    .header {
+        min-height: 0vh;
+    }
+
+    .header-content {
+        padding: 130px 30px 80px 30px;
+        flex-direction: column;
+    }
+
+    .header-txt {
+        width: 100%;
+        padding-right: 0;
+        text-align: center;
+        margin-bottom: 15px;
+    }
+
+    .header-txt h1 {
+        font-size: 90px;
+        line-height: 100px;
+    }
+
+    .header-img {
+        width: 100%;
+    }
+
+    .header-img img {
+        width: 290px;
+        padding: 10;
+    }
+
+    .about{
+        padding: 30px;
+    
+    }
+
+    .about-content {
+        flex-direction: column;
+    }
+
+    .ab1, .ab2 {
+        display: none;
+    }
+
+    .about-img {
+        width: 100%;
+        order: 2;
+    }
+
+    /* IMAGEN DE PROTEINA */ 
+    .about-img img {
+        width: 230px;
+        padding: 10px;
+    }
+
+    .about-txt {
+        width: 100%;
+        text-align: center;
+    }
+
+    h2 {
+        font-size: 70px;
+        line-height: 80px;
+    }
+
+    .information {
+        padding: 30px 30px 100px 30px;
+    }
+
+    .in1, .in2 {
+        display: none;
+    }
+
+    .contact {
+        padding: 30px;
+    }
+
+    .contact-table {
+        width: 100%;
+        margin-top: -50px;
+    }
+
+    .form {
+        padding: 30px;
+    }
+
+    form {
+        flex-direction: column;
+    }
+
+    .campo {
+        margin-bottom: 20px;
+    }
+}
+
+
+
+
+
